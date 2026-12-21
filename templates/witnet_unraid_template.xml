@@ -24,7 +24,7 @@ For further reading, head youself to the docs, qhere you will find information f
   <Category>Crypto: Tools: Other: Network:Web Network:Other</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://cryptototem.com/wp-content/uploads/2018/06/witnet-logo.jpg</Icon>
+  <Icon>https://raw.githubusercontent.com/luisalrp/unraid_docker_templates/main/images/witnet_unraid_template-icon.jpg</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
